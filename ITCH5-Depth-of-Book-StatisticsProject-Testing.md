@@ -1,14 +1,14 @@
 # Unit Test Cases
 jaybeams currently implements a unit test infrastructure based on boost, like:
 
-     `BOOST_AUTO_TEST_CASE(offline_feed_statististics_print_csv) {`
-       `jb::offline_feed_statistics::config cfg;`
-       `jb::offline_feed_statistics stats(cfg);`
-       `std::ostringstream header;`
-       `stats.print_csv_header(header);`
-       `BOOST_CHECK_EQUAL(header.str().substr(0, 5), std::string("Name,"));`
-     `// ...`
-     `}`
+     BOOST_AUTO_TEST_CASE(offline_feed_statististics_print_csv) {
+       jb::offline_feed_statistics::config cfg;
+       jb::offline_feed_statistics stats(cfg);
+       std::ostringstream header;
+       stats.print_csv_header(header);
+       BOOST_CHECK_EQUAL(header.str().substr(0, 5), std::string("Name,"));
+     // ...
+     }
 
 To leverage this framework the plan is:
 * clone the classes files ($.cpp, and $.hpp) and their unit test file (ut_$.cpp)
