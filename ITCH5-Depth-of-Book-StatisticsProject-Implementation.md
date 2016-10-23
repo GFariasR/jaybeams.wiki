@@ -92,10 +92,9 @@ The following lines are added to makefile.am
 
 After that, the new makefile is regenerated
 
->
 > ./bootstrap
+
 > ./configure --with-boost-libdir=/usr/lib/x86_64-linux-gnu
->
 
 The new make file generates a new example app called itch5bookdepth
 
@@ -106,13 +105,13 @@ The output confirms 3 classes are added to the testing battery, and successfully
 > ==================================================================
 > Testsuite summary for JayBeams 0.1
 > ===============================================================
-> TOTAL: 63
-> PASS:  63
-> SKIP:  0
-> XFAIL: 0
-> FAIL:  0
-> XPASS: 0
-> ERROR: 0
+> #TOTAL: 63
+> #PASS:  63
+> #SKIP:  0
+> #XFAIL: 0
+> #FAIL:  0
+> #XPASS: 0
+> #ERROR: 0
 
 ### Run basic verification
 
