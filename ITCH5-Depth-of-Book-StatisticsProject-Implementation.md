@@ -2,22 +2,32 @@ This project is executed inside the github framework and tools. We will start wi
 
 >https://github.com/coryan/jaybeams
 
-Issue 
-Issue #$1 Implement itch5bookdepth.cpp changes {copy pasted 1.1 into the ticket description}
-Issue #$2 Implement book_depth_statistics.$pp changes {copy pasted 1.2 into the ticket description}
-Issue #$3 Implement compute_book_depth.$pp changes {copy pasted 1.3 into the ticket description}
-Issue #$4 Implement order_book_depth.$pp changes {copy pasted 1.4 into the ticket description}
+The following is the list of issues (chronological order) that will be associated to the pull requests
+* Clone, Initial Setup, and Verification: [Issue]() 
+* Issue #$1 Implement itch5bookdepth.cpp changes {copy pasted 1.1 into the ticket description}
+* Issue #$2 Implement book_depth_statistics.$pp changes {copy pasted 1.2 into the ticket description}
+* Issue #$3 Implement compute_book_depth.$pp changes {copy pasted 1.3 into the ticket description}
+* Issue #$4 Implement order_book_depth.$pp changes {copy pasted 1.4 into the ticket description}
 
-Note: Issue #$1 will be replaced by the actual issue ticket number (when we know how to create them) before the change is committed.
+3.1.- Clone, Initial Setup, and Verification
+The following files have to be cloned:
+* /tools/
+** itch5inside.cpp -> itch5bookdepth.cpp
+* /jb/
+** offline_feed_statistics.hpp -> book_depth_statistics.hpp
+** offline_feed_statistics.cpp -> book_depth_statistics.cpp
+** ut_offline_feed_statistics.cpp -> ut_book_depth_statistics.cpp
+* /jb/itch5/
+** compute_inside.hpp -> compute_book_depth.hpp
+** compute_inside.cpp -> compute_book_depth.cpp
+** ut_compute_inside.cpp -> ut_compute_book_depth.cpp
+** order_book.hpp -> order_book_depth.hpp
+** order_book.cpp -> order_book_depth.cpp
+** ut_order_book.cpp -> ut_order_book_depth.cpp
 
-The execution plan is to start with issue 4, 3, 2, 1 in that order. Not really complicated until we reach the point when we need to test the application. 
-
-So, here a list of the tasks:
 Clone a verify: we need to prepare files, classes, unit tests infrastructure, and makefile to start from a known point.
+
 Modify and test order_book_depth
-
-
-3.1.- Clone and verify
 Run itch5inside with a known file (downloaded already)
 Save the output -> verify.txt
 Clone app and classes needed, including ut_*, rename all of them
@@ -40,22 +50,6 @@ Output : verify.txt
 
 Now a list of all the files cloned:
 
-/tools/
-itch5inside.cpp -> itch5bookdepth.cpp
-
-/jb/
-offline_feed_statistics.hpp -> book_depth_statistics.hpp
-offline_feed_statistics.cpp -> book_depth_statistics.cpp
-ut_offline_feed_statistics.cpp -> ut_book_depth_statistics.cpp
-
-/jb/itch5/
-compute_inside.hpp -> compute_book_depth.hpp
-compute_inside.cpp -> compute_book_depth.cpp
-ut_compute_inside.cpp -> ut_compute_book_depth.cpp
-
-order_book.hpp -> order_book_depth.hpp
-order_book.cpp -> order_book_depth.cpp
-ut_order_book.cpp -> ut_order_book_depth.cpp
 
 3.1.4 Create the new makefile
 
