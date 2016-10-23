@@ -12,7 +12,7 @@ The following is the list of issues (chronological order) that will be associate
 3.1.- Clone, Initial Setup, and Verification
 The following files have to be cloned:
 * /tools/
-   * itch5inside.cpp -> itch5bookdepth.cpp
+   ** itch5inside.cpp -> itch5bookdepth.cpp
 * /jb/
    * offline_feed_statistics.hpp -> book_depth_statistics.hpp
 ** offline_feed_statistics.cpp -> book_depth_statistics.cpp
