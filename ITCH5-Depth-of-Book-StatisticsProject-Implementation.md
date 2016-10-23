@@ -3,7 +3,7 @@ This project is executed inside the github framework and tools. We will start wi
 >https://github.com/coryan/jaybeams
 
 The following is the list of main tasks part of the project implementation:
-* [Clone files, update makefile, and run basic verification](Clone files, update makefile, and run basic verification)
+* [[Clone files, update makefile, and run basic verification|Clone files, update makefile, and run basic verification]]
 * Implement order_book_depth.$pp changes
 * Implement compute_book_depth.$pp changes
 * Implement book_depth_statistics.$pp changes
