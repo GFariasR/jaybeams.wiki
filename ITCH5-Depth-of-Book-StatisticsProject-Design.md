@@ -1,5 +1,4 @@
-# Design: ITCH5 Depth of Book Statistics
-## Main Program
+# Main Program
 
 Name =  /jaybeams/tools/itch5bookdepth.cpp (copied from: */itch5inside.cpp)
 
@@ -22,7 +21,7 @@ main()
 config :-> this class is modified to use book_depth_statistics instead of offline_feed_statistics
 The rest of the members are the same, including the flag to enable symbol stats.
  
-## book_depth_statistics
+# book_depth_statistics
 
 Name = /jaybeams/jb/book_depth_statistic.$pp (copied from */offline_feed_statistic.$pp)
 
@@ -38,7 +37,7 @@ Additionally the print members (like print_csv_header, print_csv, etc.) have to 
 
 Config has to handle one limit only:
 
-$$ compute_book_depth
+# compute_book_depth
 
 Name = /jaybeams/jb/itch5/compute_book_depth.$pp (copied from */compute_inside.$pp)
 
@@ -50,7 +49,7 @@ There are two changes needed in this new class:
 1.- Name convention: some local variables (like bool changed_inside) need to be changed to facilitate maintainability (until all this is refactored)
 2.- The order_book::callback type has to be modified. Does not return the BBO anymore. Returns the book_depth instead
 
-## order_book_depth
+# order_book_depth
 
 Name = jaybeams/jb/itch5/order_book_depth.$pp (copied from */order_book.$pp)
 
