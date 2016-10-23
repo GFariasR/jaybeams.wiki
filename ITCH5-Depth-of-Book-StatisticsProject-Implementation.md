@@ -11,12 +11,6 @@ The following is the list of main tasks part of the project implementation:
 
 ## Clone files, update makefile, and run basic verification
 
-Fork commit: 
-git commit -m "New files preparation. See 3.1 Clone and verify, on Project document"
-
-git push
-
-
 ### Clones files
 
 The following files are cloned:
@@ -120,44 +114,34 @@ The expected itch5bookdepth app behavior is the very same one than the existing 
 > ./itch5bookdepth --input-file=02022015.NASDAQ_ITCH50.gz --output-file=book_depth_out.txt
 > cmp inside_out.txt book_depth_out.txt
 
+## Implement order_book_depth.$pp changes
 
-3.2.- Modify and test order_book_depth
+* Changes made as documented on the [[design|ITCH5 Depth of Book StatisticsProject Design]]
 
-Changes made
-New tests added
+> git status -uno      
+> git commit -a “Adding book_depth_ and returning true in all events”       
+> git push      
 
-git status -uno
-git commit -a “Adding book_depth_ and returning true in all events”
-git push
+## Implement compute_book_depth.$pp changes
 
-3.3.- Modify and test compute_book_depth
+* Changes made as documented on the [[design|ITCH5 Depth of Book StatisticsProject Design]]
 
-Changes made
-New tests added
+> git status -uno       
+> git commit -a “Changing callback to handle book_depth”       
+> git push       
 
-git status -uno
-git commit -a “Changing callback to handle book_depth”
-git push
+## Implement book_depth_statistics.$pp changes
 
-3.4.- Modify and test book_depth_statistics
+* Changes made as documented on the [[design|ITCH5 Depth of Book StatisticsProject Design]]
 
-Changes made
-typedef histogram<integer_range_binning<unsigned long int>> book_depth_histogram_t;
-// no more than this value is recorded per nanosecond:    jb::config_attribute<config,unsigned long int> max_book_depth;
-New tests added
+> git status -uno       
+> git commit -a “add new histogram, samples bookdepth”           
+> git push       
 
-git status -uno
-git commit -a “”
-git push
+## Implement itch5bookdepth changes
 
-3.5.- Make and run the app itch5bookdepth
+* Changes made as documented on the [[design|ITCH5 Depth of Book StatisticsProject Design]]
 
-...Itch5bookdepth is running
-
-3.6.- Clean the code
- 
-done
-
-3.7.- Pull the change
-
-Ask Carlos to remove privileges
+> git status -uno       
+> git commit -a “fix memory size problem std::bad_alloc, minor cosmetics, first attemp to pull to the trunk”           
+> git push       
