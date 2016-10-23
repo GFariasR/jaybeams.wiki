@@ -1,9 +1,9 @@
 ### Aggregated
->489M samples
->8,172 symbols
->P50 = 117
->P99 = 1,767
->Max  = 3,853
+       489M samples
+       8,172 symbols
+       P50 = 117
+       P99 = 1,767
+       Max  = 3,853
 
 ### Symbol with more activity
 SPY
