@@ -1,14 +1,4 @@
-# ITCH5 Depth of Book StatisticsProject
-
-The project is to create a new program, based on 
-
-https://github.com/coryan/jaybeams/blob/master/tools/itch5stats.cpp
-
-that generates statistics about depth of book.  What is the maximum number of levels across all symbols?  What is the p95 of depth?  The median?  What about per-symbol, what is the maximum for each symbol?  The p95 for each symbol?
-
-See https://github.com/coryan/jaybeams/issues/20 for requirements
-
-# Design
+# Design: ITCH5 Depth of Book Statistics
 ## Main Program
 
 Name =  /jaybeams/tools/itch5bookdepth.cpp (copied from: */itch5inside.cpp)
