@@ -38,7 +38,16 @@ The first change is to remove the inside stats histograms and add the new one to
 
 Additionally the print members (like print_csv_header, print_csv, etc.) have to be updated.
 
-Config has to handle one limit only:
+Config has to handle one limit to mem size
+
+       // ...
+       namespace jb {
+       namespace defaults {
+       // ...
+          book_depth_stats_t max_book_depth = 10000;
+       // ...
+       } // namespace defaults
+       } // namespace jb
 
 # compute_book_depth
 
@@ -62,8 +71,10 @@ In addition order_book has to be extended to handle the book_depth_ as: all the 
 
 Instead of doing the computation every time, order_book_depth will have a member to accumulate that value. Each time there is a successful insert or remove from the book (buys or sells) the variable will increment (++) or decrement (--) accordingly. This is much faster than (+) and occurs only when needed. Unsigned int long should suffice to keep this value.
 
-Now, book_depth_ is captured by const reference “[&] foo(type_t const&) into the Lambda expression. Therefore, as long as it is possible to reference it from compute_book_depth (the one actually executing the callback) we are implementing an efficient solution (from performance perspective). 
+Now, book_depth_ is captured by const reference “[&] foo(type_t const&) into the Lambda expression. Therefore, as long as it is possible to reference it from compute_book_depth (the one actually executing the callback) the lambda object will reference to order book depth class member 
 
 order_book_depth will make have a public member to return a reference to book_depth_
 
-book_depth_t& order_book_depth::get_book_depth() {return book_depth_;};
+       //...
+       book_depth_t& order_book_depth::get_book_depth() {return book_depth_;};
+       //...
