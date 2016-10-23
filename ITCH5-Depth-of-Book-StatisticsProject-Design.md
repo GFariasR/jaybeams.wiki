@@ -2,7 +2,7 @@
 
 Name =  /jaybeams/tools/itch5bookdepth.cpp (copied from: */itch5inside.cpp)
 
-       `main()
+       main()
        // Same structure, the callback (lambda cb) will capture as follows instead:
        {
              jb::itch5::compute_book_depth::time_point recv_ts,
@@ -16,7 +16,7 @@ Name =  /jaybeams/tools/itch5bookdepth.cpp (copied from: */itch5inside.cpp)
                  << “ “ << dob
                  << "\n";
        //..
-       }`
+       }
 
 config :-> this class is modified to use book_depth_statistics instead of offline_feed_statistics
 The rest of the members are the same, including the flag to enable symbol stats.
