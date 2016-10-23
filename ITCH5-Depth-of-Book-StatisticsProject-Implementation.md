@@ -101,12 +101,12 @@ The new make file generates a new example app called itch5bookdepth
 
 The output confirms 3 classes are added to the testing battery, and successfully tested
 
-> \==================================================================
+> ==================================================================
 > Testsuite summary for JayBeams 0.1
-> \===============================================================
-> \#TOTAL: 63
-> \#PASS:  63
-> #SKIP:  0
+> ===============================================================    
+> \#TOTAL: 63    
+> \#PASS:  63    
+> \#SKIP:  0    
 > #XFAIL: 0
 > #FAIL:  0
 > #XPASS: 0
