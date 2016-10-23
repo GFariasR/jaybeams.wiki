@@ -107,10 +107,10 @@ The output confirms 3 classes are added to the testing battery, and successfully
 > \#TOTAL: 63    
 > \#PASS:  63    
 > \#SKIP:  0    
-> #XFAIL: 0
-> #FAIL:  0
-> #XPASS: 0
-> #ERROR: 0
+> \#XFAIL: 0    
+> \#FAIL:  0    
+> \#XPASS: 0    
+> \#ERROR: 0    
 
 ### Run basic verification
 
