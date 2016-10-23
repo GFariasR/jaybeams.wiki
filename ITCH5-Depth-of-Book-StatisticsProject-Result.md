@@ -4,6 +4,7 @@
 >P50 = 117
 >P99 = 1,767
 >Max  = 3,853
+
 ### Symbol with more activity
 SPY
 4,115,913 samples
