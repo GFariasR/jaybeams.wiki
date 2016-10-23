@@ -2,16 +2,16 @@ This project is executed inside the github framework and tools. We will start wi
 
 >https://github.com/coryan/jaybeams
 
-The following is the list of issues (chronological order) that will be associated to the pull requests
-* Clone files, update makefile, and run basic verification: [Issue]() 
-* Issue #$1 Implement itch5bookdepth.cpp changes {copy pasted 1.1 into the ticket description}
-* Issue #$2 Implement book_depth_statistics.$pp changes {copy pasted 1.2 into the ticket description}
-* Issue #$3 Implement compute_book_depth.$pp changes {copy pasted 1.3 into the ticket description}
-* Issue #$4 Implement order_book_depth.$pp changes {copy pasted 1.4 into the ticket description}
+The following is the list of main tasks part of the project implementation:
+* [Clone files, update makefile, and run basic verification](Clone files, update makefile, and run basic verification)
+* Implement order_book_depth.$pp changes
+* Implement compute_book_depth.$pp changes
+* Implement book_depth_statistics.$pp changes
+* Implement itch5bookdepth.cpp changes
 
 ## Clone files, update makefile, and run basic verification
 
-
+Fork commit: 
 git commit -m "New files preparation. See 3.1 Clone and verify, on Project document"
 
 git push
