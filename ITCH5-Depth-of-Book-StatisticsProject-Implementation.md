@@ -12,18 +12,18 @@ The following is the list of issues (chronological order) that will be associate
 3.1.- Clone, Initial Setup, and Verification
 The following files have to be cloned:
 * /tools/
-   ** itch5inside.cpp -> itch5bookdepth.cpp
+ * itch5inside.cpp -> itch5bookdepth.cpp
 * /jb/
-   * offline_feed_statistics.hpp -> book_depth_statistics.hpp
-** offline_feed_statistics.cpp -> book_depth_statistics.cpp
-** ut_offline_feed_statistics.cpp -> ut_book_depth_statistics.cpp
+ * offline_feed_statistics.hpp -> book_depth_statistics.hpp
+ * offline_feed_statistics.cpp -> book_depth_statistics.cpp
+ * ut_offline_feed_statistics.cpp -> ut_book_depth_statistics.cpp
 * /jb/itch5/
-** compute_inside.hpp -> compute_book_depth.hpp
-** compute_inside.cpp -> compute_book_depth.cpp
-** ut_compute_inside.cpp -> ut_compute_book_depth.cpp
-** order_book.hpp -> order_book_depth.hpp
-** order_book.cpp -> order_book_depth.cpp
-** ut_order_book.cpp -> ut_order_book_depth.cpp
+ * compute_inside.hpp -> compute_book_depth.hpp
+ * compute_inside.cpp -> compute_book_depth.cpp
+ * ut_compute_inside.cpp -> ut_compute_book_depth.cpp
+ * order_book.hpp -> order_book_depth.hpp
+ * order_book.cpp -> order_book_depth.cpp
+ * ut_order_book.cpp -> ut_order_book_depth.cpp
 
 Clone a verify: we need to prepare files, classes, unit tests infrastructure, and makefile to start from a known point.
 
