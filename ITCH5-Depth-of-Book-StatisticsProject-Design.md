@@ -29,9 +29,12 @@ book_depth_statistics :-> handles the new histogram : range 0..unsigned long int
 
 The new class has to be modified to remove the calculations that are not needed (related to the inside calculation). 
 The first change is to remove the inside stats histograms and add the new one to keep book_depth value:
-typedef histogram<integer_range_binning<book_depth_t>> book_depth_histogram_t;
-... 
-book_depth_histogram_t book_depth_;
+
+       // ...
+       typedef histogram<integer_range_binning<book_depth_t>> book_depth_histogram_t;
+       // ... 
+       book_depth_histogram_t book_depth_;
+       // ...
 
 Additionally the print members (like print_csv_header, print_csv, etc.) have to be updated.
 
