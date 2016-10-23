@@ -92,8 +92,7 @@ The following lines are added to makefile.am
 
 After that, the new makefile is regenerated
 
-> ./bootstrap
-
+> ./bootstrap    
 > ./configure --with-boost-libdir=/usr/lib/x86_64-linux-gnu
 
 The new make file generates a new example app called itch5bookdepth
